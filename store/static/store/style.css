@@ -1,0 +1,77 @@
+/* Base Typography and Colors */
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: #F9F8F6; /* Soft alabaster/beige */
+    color: #2C2C2C; /* Deep charcoal */
+    margin: 0;
+    padding: 50px 8vw;
+}
+
+/* Elegant Header */
+h1 {
+    text-align: center;
+    font-weight: normal;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #D1C7BD;
+    padding-bottom: 20px;
+    margin-bottom: 50px;
+}
+
+/* Minimalist Grid Layout */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+/* Clean Product Cards */
+.product-card {
+    background-color: #FFFFFF;
+    padding: 40px 30px;
+    border: 1px solid #EAE6E1;
+    text-align: center;
+    transition: box-shadow 0.4s ease;
+}
+
+.product-card:hover {
+    box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+}
+
+.product-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.product-card p {
+    color: #7A7A7A;
+    font-style: italic;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.price {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #111;
+}
+
+/* Understated Buttons */
+button {
+    background-color: #2C2C2C;
+    color: #FFFFFF;
+    border: none;
+    padding: 14px 28px;
+    font-family: 'Georgia', serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #555555;
+}

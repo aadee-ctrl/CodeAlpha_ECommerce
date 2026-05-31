@@ -1,0 +1,13 @@
+# Python Environment
+venv/
+__pycache__/
+*.pyc
+
+# Database
+db.sqlite3
+
+# Environment Variables
+.env
+
+# Static files (optional, but good practice if collecting them later)
+staticfiles/

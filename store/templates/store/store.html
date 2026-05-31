@@ -1,0 +1,34 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exclusive Collection</title>
+    <link rel="stylesheet" type="text/css" href="{% static 'store/style.css' %}">
+    <head>
+    <title>Exclusive Collection</title>
+    <link rel="stylesheet" type="text/css" href="{% static 'store/style.css' %}">
+    
+    <script type="text/javascript">
+        var user = '{{ request.user }}';
+        var csrftoken = '{{ csrf_token }}';
+    </script>
+
+</head>
+</head>
+<body>
+    
+    <h1>Exclusive Collection</h1>
+    
+    <div class="product-grid">
+        {% for product in products %}
+            <div class="product-card">
+                <h3>{{ product.name }}</h3>
+                <p>{{ product.description }}</p>
+                <div class="price">Price: ${{ product.price }}</div>
+                <button data-product="{{ product.id }}" data-action="add" class="update-cart">Add to Cart</button>
+            </div>
+        {% endfor %}
+    </div>
+<script type="text/javascript" src="{% static 'store/cart.js' %}"></script>
+</body>
+</html>
